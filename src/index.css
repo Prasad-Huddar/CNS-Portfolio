@@ -1,0 +1,294 @@
+@config "../tailwind.config.js";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-section: #f1f5f9;
+  --bg-nav: rgba(255, 255, 255, 0.95);
+  --bg-footer: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-input: #ffffff;
+  --bg-table-head: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-accent: #0369a1;
+  --text-accent-blue: #1d4ed8;
+  --text-accent-violet: #6d28d9;
+  --text-success: #047857;
+  --text-danger: #be123c;
+  --text-warning: #b45309;
+  --border-main: #cbd5e1;
+  --border-subtle: #e2e8f0;
+  --border-accent: #0284c7;
+  --accent-solid: #0284c7;
+  --accent-solid-hover: #0369a1;
+  --accent-tint: #e0f2fe;
+  --blue-tint: #dbeafe;
+  --success-tint: #ecfdf5;
+  --danger-tint: #fff1f2;
+  --warning-tint: #fffbeb;
+  --violet-tint: #f5f3ff;
+  --card-shadow: 0 4px 20px -6px rgba(15, 23, 42, 0.08);
+}
+
+html.dark {
+  --bg-page: #050914;
+  --bg-section: #080e1e;
+  --bg-nav: rgba(5, 9, 20, 0.92);
+  --bg-footer: #040711;
+  --bg-card: #0b1326;
+  --bg-subtle: #0f172a;
+  --bg-input: #060b18;
+  --bg-table-head: #0f172a;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-accent: #38bdf8;
+  --text-accent-blue: #60a5fa;
+  --text-accent-violet: #a78bfa;
+  --text-success: #34d399;
+  --text-danger: #fb7185;
+  --text-warning: #fbbf24;
+  --border-main: #1e293b;
+  --border-subtle: #1e293b;
+  --border-accent: #06b6d4;
+  --accent-solid: #0284c7;
+  --accent-solid-hover: #0ea5e9;
+  --accent-tint: rgba(6, 182, 212, 0.14);
+  --blue-tint: rgba(59, 130, 246, 0.15);
+  --success-tint: rgba(16, 185, 129, 0.12);
+  --danger-tint: rgba(244, 63, 94, 0.12);
+  --warning-tint: rgba(245, 158, 11, 0.12);
+  --violet-tint: rgba(139, 92, 246, 0.15);
+  --card-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.45);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', 'Manrope', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg-page);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-main);
+    border-radius: 9999px;
+  }
+}
+
+/* Smooth transition for theme switches without interfering with transforms */
+html:not(.theme-vt-active),
+html:not(.theme-vt-active) body,
+html:not(.theme-vt-active) header,
+html:not(.theme-vt-active) footer,
+html:not(.theme-vt-active) main,
+html:not(.theme-vt-active) section,
+html:not(.theme-vt-active) article,
+html:not(.theme-vt-active) div,
+html:not(.theme-vt-active) nav,
+html:not(.theme-vt-active) table,
+html:not(.theme-vt-active) th,
+html:not(.theme-vt-active) td,
+html:not(.theme-vt-active) button,
+html:not(.theme-vt-active) a,
+html:not(.theme-vt-active) input,
+html:not(.theme-vt-active) textarea {
+  transition:
+    background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+@layer utilities {
+  .theme-page {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+
+  .theme-section {
+    background-color: var(--bg-section);
+  }
+
+  .theme-nav {
+    background-color: var(--bg-nav);
+    border-color: var(--border-subtle);
+  }
+
+  .theme-footer {
+    background-color: var(--bg-footer);
+    border-color: var(--border-subtle);
+    color: var(--text-secondary);
+  }
+
+  .glass-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--card-shadow);
+  }
+
+  .glass-card-hover:hover {
+    border-color: var(--border-accent);
+  }
+
+  .theme-subtle {
+    background-color: var(--bg-subtle);
+    border-color: var(--border-subtle);
+  }
+
+  .theme-input {
+    background-color: var(--bg-input);
+    color: var(--text-primary);
+    border: 1px solid var(--border-main);
+  }
+
+  .theme-table-head {
+    background-color: var(--bg-table-head);
+    border-color: var(--border-subtle);
+  }
+
+  .theme-text {
+    color: var(--text-primary);
+  }
+
+  .theme-text-sec {
+    color: var(--text-secondary);
+  }
+
+  .theme-text-muted {
+    color: var(--text-muted);
+  }
+
+  .theme-accent {
+    color: var(--text-accent);
+  }
+
+  .theme-accent-blue {
+    color: var(--text-accent-blue);
+  }
+
+  .theme-accent-violet {
+    color: var(--text-accent-violet);
+  }
+
+  .theme-success {
+    color: var(--text-success);
+  }
+
+  .theme-danger {
+    color: var(--text-danger);
+  }
+
+  .theme-warning {
+    color: var(--text-warning);
+  }
+
+  .theme-border {
+    border-color: var(--border-subtle);
+  }
+
+  .theme-border-strong {
+    border-color: var(--border-main);
+  }
+
+  .theme-badge-accent {
+    background-color: var(--accent-tint);
+    color: var(--text-accent);
+    border: 1px solid var(--border-accent);
+  }
+
+  .theme-badge-blue {
+    background-color: var(--blue-tint);
+    color: var(--text-accent-blue);
+  }
+
+  .theme-badge-success {
+    background-color: var(--success-tint);
+    color: var(--text-success);
+  }
+
+  .theme-badge-danger {
+    background-color: var(--danger-tint);
+    color: var(--text-danger);
+  }
+
+  .theme-badge-warning {
+    background-color: var(--warning-tint);
+    color: var(--text-warning);
+  }
+
+  .theme-badge-violet {
+    background-color: var(--violet-tint);
+    color: var(--text-accent-violet);
+  }
+
+  .theme-btn-primary {
+    background-color: var(--accent-solid);
+    color: #ffffff;
+  }
+
+  .theme-btn-primary:hover {
+    background-color: var(--accent-solid-hover);
+  }
+
+  .cyber-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(2, 132, 199, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(2, 132, 199, 0.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  html.dark .cyber-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 4s ease-in-out infinite;
+}
