@@ -11,15 +11,6 @@ export const PROJECT_INFO = {
   institution: 'KLE Technological University, Hubballi',
   disclaimer:
     'Academic e-commerce prototype designed for Cryptography and Network Security coursework. It is not a production payment gateway and does not process real card payments.',
-  docs: [
-    {
-      label: 'Course Review Presentation (PPTX)',
-      filename: 'Secure_ECommerce_CNS_Review1_v7.pptx',
-      href: '/docs/Secure_ECommerce_CNS_Review1_v7.pptx',
-      type: 'PPTX',
-      description: '20-slide Review 1 deck covering abstract, architecture, hybrid crypto, testing, and references.',
-    },
-  ],
   github: {
     label: 'GitHub Repository',
     repoName: 'Prasad-Huddar/Cryptographic-Network-Security',

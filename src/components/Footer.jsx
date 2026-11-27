@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Presentation, Github, ExternalLink } from 'lucide-react';
+import { ShieldCheck, Github, ExternalLink } from 'lucide-react';
 import { PROJECT_INFO } from '../data/project';
 
 const FOOTER_LINKS = [
@@ -85,14 +85,6 @@ export default function Footer() {
               <span className="text-[10px] font-mono opacity-85 truncate">
                 {PROJECT_INFO.github.repoName}
               </span>
-            </a>
-            <a
-              href="/docs/Secure_ECommerce_CNS_Review1_v7.pptx"
-              download="Secure_ECommerce_CNS_Review1_v7.pptx"
-              className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl glass-card glass-card-hover text-xs theme-text"
-            >
-              <Presentation className="w-4 h-4 theme-accent shrink-0" />
-              <span>Download Review 1 PPTX</span>
             </a>
           </div>
         </div>
