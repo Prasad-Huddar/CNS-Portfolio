@@ -9,8 +9,6 @@ export const PROJECT_INFO = {
   academicYear: '2026–2027',
   department: 'Department of Computer Science and Engineering',
   institution: 'KLE Technological University, Hubballi',
-  disclaimer:
-    'Academic e-commerce prototype designed for Cryptography and Network Security coursework. It is not a production payment gateway and does not process real card payments.',
   github: {
     label: 'GitHub Repository',
     repoName: 'Prasad-Huddar/Cryptographic-Network-Security',

@@ -13,7 +13,6 @@ import {
 import PageTransition from '../components/PageTransition';
 import SectionHeading from '../components/SectionHeading';
 import HeroSection from '../sections/HeroSection';
-import ProjectStats from '../sections/ProjectStats';
 import ProjectWalkthroughPlayer from '../components/ProjectWalkthroughPlayer';
 
 const QUICK_ROUTES = [
@@ -83,7 +82,6 @@ export default function Home() {
     >
       <div className="-mt-20 pt-16 theme-page">
         <HeroSection />
-        <ProjectStats />
         <ProjectWalkthroughPlayer />
 
         <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

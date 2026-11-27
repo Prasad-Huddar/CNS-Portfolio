@@ -547,7 +547,7 @@ export default function ProjectWalkthroughPlayer() {
   const overallProgress = Math.round(((sceneIdx + progress / 100) / VIDEO_SCENES.length) * 100);
 
   return (
-    <section className="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="project-highlights" className="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div ref={playerRef} className="glass-card rounded-2xl overflow-hidden shadow-xl">
         {/* Video Header Bar */}
         <div className="px-5 py-3.5 border-b theme-border theme-subtle flex flex-wrap items-center justify-between gap-3">
