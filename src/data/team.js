@@ -14,8 +14,8 @@ export const TEAM_MEMBERS = [
   {
     id: 'prasad',
     name: 'Prasad V Huddar',
-    usn: '01FE24BCS401',
     rollNumber: '451',
+    linkedin: 'https://www.linkedin.com/in/prasad-huddar18',
     photo: prasadPhoto,
     objectPosition: '50% 20%',
     scaleClass: 'scale-100 group-hover:scale-[1.04]',
@@ -25,8 +25,8 @@ export const TEAM_MEMBERS = [
   {
     id: 'supritkumar',
     name: 'Supritkumar R P',
-    usn: '01FE24BCS415',
     rollNumber: '465',
+    linkedin: 'https://www.linkedin.com/in/supritkumar-rp/',
     photo: supritPhoto,
     objectPosition: '50% 20%',
     scaleClass: 'scale-100 group-hover:scale-[1.04]',
@@ -36,8 +36,8 @@ export const TEAM_MEMBERS = [
   {
     id: 'pritesh',
     name: 'Pritesh Kotur',
-    usn: '01FE23BCS131',
     rollNumber: '417',
+    linkedin: 'https://www.linkedin.com/in/pritesh-kotur-11b98132b/',
     photo: priteshPhoto,
     objectPosition: '50% 18%',
     scaleClass: 'scale-100 group-hover:scale-[1.04]',
@@ -47,8 +47,8 @@ export const TEAM_MEMBERS = [
   {
     id: 'manish',
     name: 'Manish V G',
-    usn: '01FE23BCS259',
     rollNumber: '441',
+    linkedin: 'https://www.linkedin.com/in/manish-giritammannavar-57334a3a5/',
     photo: manishPhoto,
     objectPosition: '50% 18%',
     scaleClass: 'scale-100 group-hover:scale-[1.04]',
